@@ -1,0 +1,165 @@
+/* ── Custom sidebar ──────────────────────────────────── */
+
+.hosting-admin .hosting-admin-menu {
+	background: #1d2327;
+	min-height: 100vh;
+	padding-top: 12px;
+}
+
+.hosting-admin .hosting-admin-menu-header {
+	color: #fff;
+	font-size: 14px;
+	font-weight: 600;
+	padding: 12px 16px 16px;
+	display: flex;
+	align-items: center;
+	gap: 8px;
+}
+
+.hosting-admin .hosting-admin-menu-header .dashicons {
+	font-size: 20px;
+	width: 20px;
+	height: 20px;
+	color: #72aee6;
+}
+
+.hosting-admin .hosting-admin-menu ul {
+	list-style: none;
+	margin: 0;
+	padding: 0;
+}
+
+.hosting-admin .hosting-admin-menu-item a {
+	display: flex;
+	align-items: center;
+	gap: 10px;
+	padding: 10px 16px;
+	color: #c3c4c7;
+	text-decoration: none;
+	font-size: 14px;
+	transition: background 0.1s, color 0.1s;
+}
+
+.hosting-admin .hosting-admin-menu-item a:hover {
+	background: #2c3338;
+	color: #72aee6;
+}
+
+.hosting-admin .hosting-admin-menu-item a .dashicons {
+	font-size: 20px;
+	width: 20px;
+	height: 20px;
+}
+
+.hosting-admin .hosting-admin-menu-active a,
+.hosting-admin .hosting-admin-menu-active a:hover {
+	background: #2271b1;
+	color: #fff;
+}
+
+.hosting-admin .hosting-admin-menu-active a .dashicons {
+	color: #fff;
+}
+
+/* ── Sidebar layout integration ─────────────────────── */
+
+.hosting-admin #adminmenuwrap {
+	width: 200px;
+}
+
+.hosting-admin #wpcontent {
+	margin-left: 200px;
+}
+
+/* ── Content area ───────────────────────────────────── */
+
+#hosting-admin-app {
+	margin: 20px 20px 20px 0;
+}
+
+.hosting-admin-header {
+	display: flex;
+	align-items: center;
+	justify-content: space-between;
+	margin-bottom: 24px;
+}
+
+.hosting-admin-header h1 {
+	font-size: 23px;
+	font-weight: 400;
+	margin: 0;
+	padding: 0;
+	line-height: 1.3;
+}
+
+.hosting-admin-cards {
+	display: grid;
+	grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+	gap: 16px;
+	margin-bottom: 24px;
+}
+
+.hosting-admin-card {
+	background: #fff;
+	border: 1px solid #c3c4c7;
+	border-radius: 4px;
+	padding: 24px;
+}
+
+.hosting-admin-card h2 {
+	font-size: 14px;
+	font-weight: 600;
+	margin: 0 0 12px;
+	padding: 0;
+	color: #1d2327;
+}
+
+.hosting-admin-card .value {
+	font-size: 28px;
+	font-weight: 300;
+	color: #2271b1;
+	line-height: 1.2;
+}
+
+.hosting-admin-card .description {
+	color: #646970;
+	margin-top: 8px;
+	font-size: 13px;
+}
+
+.hosting-admin-notice {
+	background: #fff;
+	border: 1px solid #c3c4c7;
+	border-left-width: 4px;
+	border-left-color: #2271b1;
+	border-radius: 4px;
+	padding: 16px 20px;
+	margin-bottom: 24px;
+}
+
+.hosting-admin-notice p {
+	margin: 0;
+}
+
+.hosting-admin-placeholder {
+	background: #fff;
+	border: 1px solid #c3c4c7;
+	border-radius: 4px;
+	padding: 48px;
+	text-align: center;
+	color: #646970;
+}
+
+.hosting-admin-placeholder .dashicons {
+	font-size: 48px;
+	width: 48px;
+	height: 48px;
+	margin-bottom: 16px;
+	color: #c3c4c7;
+}
+
+.hosting-admin-loading {
+	text-align: center;
+	padding: 48px;
+	color: #646970;
+}
